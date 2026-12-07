@@ -6,7 +6,7 @@
 
 # 
 
-# \*\*Group members:\*\* \[Obhakhan Ise Usifo, Ayomide, add the others]
+# \*\*Group members:\*\* \[Obhakhan Ise Usifo, Ayomide,Eguakhide Daniella]
 
 # 
 
