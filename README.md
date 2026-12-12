@@ -2,7 +2,7 @@
 
 **Task:** predict whether a death is climate-sensitive (`is_climate_sensitive`, 1 or 0) for mortality records from villages around Iganga, Uganda, using age, gender, zone, location, date, temperature and rainfall.
 
-**Group members:** Obhakhan Ise Usifo, Ayomide, Eguakhide Daniella
+**Group members:** Joseph Obhakhan, Ayomide, Eguakhide Daniella, Osujoye Ebunoluwa, Racheal Okogie.
 
 ## Repo layout
 
